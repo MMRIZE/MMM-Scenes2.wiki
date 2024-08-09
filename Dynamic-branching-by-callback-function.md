@@ -17,16 +17,16 @@ scenario: [
       const isWeekend = (now.getDay() === 0) || (now.getDay() === 6) // Saturday or Sunday
       const isSpecificHours = (now.getHours() > 7) && (now.getHours() < 9) // Between 7 o'clock and 9 o'clock
       window.SceneMode = (isWeekend && isSpecificHours) ? "Special" : "Normal"
-
-      return (window.SceneMode === "Special") ? "SceneD" : "SceneB" // If it's a special scene, go to SceneD, otherwise go to SceneB
+      return (window.SceneMode === "Special") ? "SceneD" : "SceneB" // If it's a special scene, go forward to SceneD, otherwise to SceneB
     },
     previous: () => {
-      return (window.SceneMode === "Special") ? "SceneE" : "SceneC" // If it's a special scene, go to SceneE, otherwise go to SceneC
-    }
+      return (window.SceneMode === "Special") ? "SceneE" : "SceneC" // If it's a special scene, go backward to SceneE, otherwise to SceneC
+    },
+    ...
   },
-  { name: "SceneB", }, // 2nd scene in the Normal scenario
-  { name: "SceneC", next: "SceneA" }, // last scene in the Normal scenario
+  { name: "SceneB", ... }, // 2nd scene in the Normal scenario
+  { name: "SceneC", next: "SceneA", ... }, // last scene in the Normal scenario (Return to SceneA)
   { name: "ScneeD", }, // 2nd scene in the Special scenario
-  { name: "SceneE", next: "SceneA" }, // last scene in the Special scenario
+  { name: "SceneE", next: "SceneA" }, // last scene in the Special scenario (Return to SceneA)
 ],
 ```
