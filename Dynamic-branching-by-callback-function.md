@@ -14,8 +14,8 @@ scenario: [
     name: "SceneA", 
     next: () => {
       const now = new Date()
-      const isWeekend = now.getDay() === 0 || now.getDay() === 6 // Saturday or Sunday
-      const isSpecificHours = now.getHours() > 7 && now.getHours() < 9 // Between 7 o'clock and 9 o'clock
+      const isWeekend = (now.getDay() === 0) || (now.getDay() === 6) // Saturday or Sunday
+      const isSpecificHours = (now.getHours() > 7) && (now.getHours() < 9) // Between 7 o'clock and 9 o'clock
       window.SceneMode = (isWeekend && isSpecificHours) ? "Special" : "Normal"
 
       return (window.SceneMode === "Special") ? "SceneD" : "SceneB" // If it's a special scene, go to SceneD, otherwise go to SceneB
