@@ -1,4 +1,6 @@
 # case assumption
+> Since 1.1.0
+
 You want to display three scenes sequentially (**SceneA -> SceneB -> SceneC -> SceneA -> ...**) in the usual time. 
 
 But when the specific notification(maybe from `MMM-Remote-Control` or `MMM-Button` or ...) is incoming, you want to show another scenario (**SceneD -> SceneE**) and then halt there until the other notification arrives.
