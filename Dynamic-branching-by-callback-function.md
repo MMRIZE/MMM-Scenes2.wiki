@@ -26,7 +26,7 @@ scenario: [
   },
   { name: "SceneB", ... }, // 2nd scene in the Normal scenario
   { name: "SceneC", next: "SceneA", ... }, // last scene in the Normal scenario (Return to SceneA)
-  { name: "ScneeD", }, // 2nd scene in the Special scenario
-  { name: "SceneE", next: "SceneA" }, // last scene in the Special scenario (Return to SceneA)
+  { name: "ScneeD", ... }, // 2nd scene in the Special scenario
+  { name: "SceneE", next: "SceneA", ... }, // last scene in the Special scenario (Return to SceneA)
 ],
 ```
