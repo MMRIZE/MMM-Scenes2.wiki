@@ -32,3 +32,5 @@ scenario: [
   { name: "SceneE", next: "SceneA", ... }, // last scene in the Special scenario (Return to SceneA)
 ],
 ```
+
+When the `SceneA` finishes, the next scene would be selected between `SceneB` or `SceneD` by the result of `next` callback function. 
