@@ -19,10 +19,10 @@ scenario: [
       const isWeekend = (now.getDay() === 0) || (now.getDay() === 6) // Saturday or Sunday
       const isSpecificHours = (now.getHours() > 7) && (now.getHours() < 9) // Between 7 o'clock and 9 o'clock
       window.SceneMode = (isWeekend && isSpecificHours) ? "Special" : "Normal"
-      return (window.SceneMode === "Special") ? "SceneD" : "SceneB" // If it's a special mode, go forward to SceneD, otherwise to SceneB
+      return (window?.SceneMode === "Special") ? "SceneD" : "SceneB" // If it's a special mode, go forward to SceneD, otherwise to SceneB
     },
     previous: () => {
-      return (window.SceneMode === "Special") ? "SceneE" : "SceneC" // If it's a special mode, go backward to SceneE, otherwise to SceneC
+      return (window?.SceneMode === "Special") ? "SceneE" : "SceneC" // If it's a special mode, go backward to SceneE, otherwise to SceneC
     },
     ...
   },
