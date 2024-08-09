@@ -1,5 +1,7 @@
 # case assumption
 
+> Since 1.1.0
+
 You want to play 2 scenarios by time condition.
 1. Normal mode (usual working days): SceneA -> SceneB -> SceneC -> SceneA -> SceneB, ...
 2. Special mode (Sat/Sunday morning): SceneA -> SceneD -> SceneE -> SceneA -> SceneD, ...
